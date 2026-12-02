@@ -29,8 +29,65 @@ Additionally, the `unit_price` field will store the item's price at the time of 
 | POST      | /api/customers        | Create customer      |
 | GET       | /api/customers        | Get all custimers    |
 | GET       | /api/customers/:id    | Get customer         |
-| PUT       | /api/customers/:id    | Update customer      |
+| PUT       | /api/customers/:id    | Edit customer        |
 | DELETE    | /api/customers/:id    | Delete customer      |
 
 
+# Employees API
+| METHOD    | ENDPOINT | USAGE |
+| ------    | -------- | ----- |
+|POST       | /api/employees       | Create employee    |
+|GET        | /api/employees       | Get all employees  |
+|GET        | /api/employees/:id   | Get employee       |
+|PUT        | /api/employees/:id   | Edit employee      |
+|DELETE     | /api/employees/:id   | Delete employee    |
 
+Roles : `ADMIN` `MANAGER` `EMPLOYEE`
+
+# Products API
+| METHOD    | ENDPOINT | USAGE |
+| ------    | -------- | ----- |
+|POST       | /api/products             | Create product    |
+|GET        | /api/products             | Get all products  |
+|GET        | /api/products/:id         | Get product       |
+|PUT        | /api/products/:id         | Edit product      |
+|PATCH      | /api/products/:id/stock   | Update stock      |
+|DELETE     | /api/employees/:id        | Delete product    |
+
+# Orders API
+| METHOD    | ENDPOINT | USAGE |
+| ------    | -------- | ----- |
+|POST       | /api/orders               | Create order              |
+|GET        | /api/orders               | Get all orders            |
+|GET        | /api/orders/:id           | Info about order          |
+|GET        | /api/orders/:id/items     | Info about items in order |
+|PATCH      | /api/orders/:id/status    | Edit order status         |
+
+# JSON Sample how i can create order
+``` Json {
+  "customerId": 1,
+  "employeeId": 2,
+  "items": [
+    {
+      "productId": 1,
+      "quantity": 2
+    },
+    {
+      "productId": 3,
+      "quantity": 1
+    }
+  ]
+}
+```
+
+# HTTP Status codes
+
+|Code	| Answer	| Meaning          |
+|-------|-----------|------------------|
+|200	|OK                    | getting or changing |
+|201	|Created               | Creating an record |
+|204	|No Content	           | Successful deletion |
+|400	|Bad Request	       | Incorrect data |
+|404	|Not Found	           | Record not found |
+|409	|Conflict	           | Data conflict or product shortage |
+|500	|Internal Server Error | Server error |

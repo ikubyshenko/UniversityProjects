@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcommerceSystem - Orders</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">EcommerceSystem</a>
+
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="customers.html" class="nav-link">Customers</a>
+                <a href="employees.html" class="nav-link">Employees</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="orders.html" class="nav-link active">Orders</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <div class="page-heading">
+            <div>
+                <h1>Orders</h1>
+                <p>Manage customer orders</p>
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>Order List</h2>
+                <span id="orderTotal" class="muted-text">0 orders</span>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer</th>
+                            <th>Employee</th>
+                            <th>Total Amount</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ordersTable">
+                        <tr>
+                            <td colspan="6" class="empty-state">
+                                Loading orders...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-section order-form-section">
+            <div class="section-heading">
+                <h2>Create New Order</h2>
+            </div>
+
+            <form id="orderForm">
+
+                <div class="order-details-grid">
+
+                    <div class="form-group">
+                        <label for="customer">Customer</label>
+                        <select id="customer" required>
+                            <option value="">Select customer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="employee">Employee</label>
+                        <select id="employee">
+                            <option value="">No employee assigned</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="section-heading">
+                    <h2>Order Items</h2>
+                </div>
+
+                <div id="orderItems">
+
+                    <div class="order-item">
+                        <div class="form-group">
+                            <label>Product</label>
+                            <select class="item-product" required>
+                                <option value="">Select product</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Quantity</label>
+                            <input type="number" class="item-quantity"
+                                min="1" value="1" required>
+                        </div>
+
+                        <button type="button" class="btn btn-delete remove-item" hidden>
+                            Remove
+                        </button>
+                    </div>
+
+                </div>
+
+                <button type="button" class="btn btn-secondary" id="addItemButton">
+                    + Add Product
+                </button>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">
+                        Create Order
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <footer class="footer">
+            <span>2026 Ilya Kubyshenko / ISU(US) 24 / Assignment 2</span>
+            <span>EcommerceSystem</span>
+        </footer>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/orders.js"></script>
+
+</body>
+</html>

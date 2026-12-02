@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcommerceSystem - Customers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">EcommerceSystem</a>
+
+            <nav class="navigation">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="customers.html" class="nav-link active">Customers</a>
+                <a href="employees.html" class="nav-link">Employees</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="orders.html" class="nav-link">Orders</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <div class="page-heading">
+            <div>
+                <h1>Customers</h1>
+                <p>Manage your customers</p>
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <div class="management-layout">
+
+            <section class="content-section table-section">
+                <div class="section-heading">
+                    <h2>Customer List</h2>
+                    <span id="customerTotal" class="muted-text">0 customers</span>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="customersTable">
+                            <tr>
+                                <td colspan="6" class="empty-state">
+                                    Loading customers...
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="content-section form-section">
+                <div class="section-heading">
+                    <h2 id="formTitle">Add Customer</h2>
+                </div>
+
+                <form id="customerForm">
+
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="text" id="phone">
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary" id="submitButton">
+                            Add Customer
+                        </button>
+
+                        <button type="button" class="btn btn-secondary" id="cancelButton" hidden>
+                            Cancel
+                        </button>
+                    </div>
+
+                </form>
+            </section>
+
+        </div>
+
+        <footer class="footer">
+            <span>2026 Ilya Kubyshenko / ISU(US) 24 / Assignment 2</span>
+            <span>EcommerceSystem</span>
+        </footer>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/customers.js"></script>
+
+</body>
+</html>

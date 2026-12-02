@@ -71,7 +71,33 @@ Roles : `ADMIN` `MANAGER` `EMPLOYEE`
 |GET        | /api/orders/:id/items     | Info about items in order |
 |PATCH      | /api/orders/:id/status    | Edit order status         |
 
-# JSON Sample how i can create order
+# JSON Samples how add some JSON's
+Create customer
+``` JSON {
+  "first_name": "Ilya",
+  "last_name": "Kubyshenko",
+  "email": "ilyakubyshenko@gmail.com",
+  "phone": "+77001234567"
+}
+```
+Create employee
+```JSON {
+    "first_name": "Alex",
+    "last_name": "Smith",
+    "email": "alex@example.com",
+    "role": "ADMIN"
+}
+```
+Create product
+```JSON {
+    "name": "Gaming Laptop",
+    "description": "Gaming laptop with 16GB RAM and 1TB SSD",
+    "price": 850000,
+    "stock_quantity": 10
+}
+```
+
+Create order 
 ``` Json {
   "customerId": 1,
   "employeeId": 2,

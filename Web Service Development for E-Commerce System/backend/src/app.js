@@ -1,13 +1,25 @@
 import express from 'express';
 import cors from 'cors';
 import pool from './config/database.js';
+import path from 'path';
 import customerRoutes from './routes/customerRoutes.js';
+import employeeRoutes from './routes/employeeRoutes.js';
+import productRoutes from './routes/productRoutes.js';
+import orderRoutes from './routes/orderRoutes.js';
+import { fileURLToPath } from 'url';
 
 const app = express();
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
 
 app.use(cors());
 app.use(express.json());
+app.use(express.static(path.resolve(__dirname, '../../frontend')));
+app.use('/api/employees', employeeRoutes);
 app.use('/api/customers', customerRoutes);
+app.use('/api/products', productRoutes);
+app.use('/api/orders', orderRoutes);
 
 // Main route
 app.get('/', (req, res) => {

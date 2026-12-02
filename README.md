@@ -35,6 +35,21 @@ My main areas of interest include:
 |---|---|---|---|
 | **Database Management System** | Database applications and CRUD operations. FinalExam project has lost | <img src="https://img.shields.io/badge/Python-brightgreen?style=plastic&logo=python&color=white" alt="Python"> <img src="https://img.shields.io/badge/Java-brightgreen?style=plastic&logo=openjdk&logoColor=orange&color=white" alt="Java"> <img src="https://img.shields.io/badge/PostgreSQL-brightgreen?style=plastic&logo=postgresql&color=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MongoDB-brightgreen?style=plastic&logo=mongodb&color=white" alt="MongoDB"> | <img src="https://img.shields.io/badge/Finished-brightgreen?style=plastic&color=green" alt="Status"> |
 | **Java/Assignment 1** | An application for managing products, users, and orders. | <img src="https://img.shields.io/badge/Java-brightgreen?style=plastic&logo=openjdk&logoColor=orange&color=white" alt="Java"> <img src="https://img.shields.io/badge/JavaFX-brightgreen?style=plastic&logo=coffeescript&logoColor=orange&color=white" alt="JavaFX"> | <img src="https://img.shields.io/badge/Finished-brightgreen?style=plastic&color=green" alt="Status"> |
+| Web Service Development for E-Commerce System | The project provides a REST API and a simple web interface for managing customers, employees, products, and orders. It uses Node.js and Express.js for the backend, PostgreSQL for data storage, and HTML, CSS, and JavaScript for the frontend. | [![WebStorm](https://img.shields.io/badge/WebStorm-000?logo=webstorm&logoColor=fff)](#)
+[![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white)](#)
+[![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+[![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)](#)
+[![JSON](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff)](#)
+[![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)](#)
+[![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB)](#)
+[![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)](#)
+[![JavaScript](https://img.shields.io/badge/.ENV-F7DF1E?logo=dotenv&logoColor=000)](#)
+[![PGdriver](https://img.shields.io/badge/PG_(Driver)-%23316192.svg?logo=postgresql&logoColor=white)](#)
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
+[![Mermaid](https://img.shields.io/badge/Mermaid-EE2950?logo=mermaid&logoColor=fff)](#) | <img src="https://img.shields.io/badge/Finished-brightgreen?style=plastic&color=green" alt="Status"> |
 > This repository is continuously updated as I complete new assignments and develop new projects.
 
 ##  Technologies & Tools

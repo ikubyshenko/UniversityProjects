@@ -1,5 +1,7 @@
 # Exercise 2 Docs
 
+Requiered npm modules : express / cors / dotenv / pg
+
 # Database Plan
 | RELATIONSHIPS | TYPE                          |
 | ------------- | ----                          |
@@ -8,6 +10,12 @@
 | ORDER_ITEMS   | M -> 1                        |
 | PRODUCTS      | NONE                          |
 | EMPLOYEES     | 1 -> M "USING -> EMPLOYEE_ID" |
+
+`ON DELETE RESTRICT` - A customer cannot be deleted if they have orders.
+
+`ON DELETE SET NULL` - When an employee is deleted, their ID in the order becomes NULL, but the order itself is retained.
+
+`ON DELETE CASCADE` - When an order is deleted, its line items are automatically deleted.
 
 # Proecting Database 
 
